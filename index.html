@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Altair Corp — Yevropa viza va ish joylari</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "sans-serif"] },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans text-gray-900">
+    <header class="fixed top-0 left-0 right-0 bg-white shadow z-20">
+      <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+        <div class="flex items-center space-x-2">
+          <img src="icons/logo.svg" alt="Altair Corp" class="h-8 w-8" />
+          <span class="font-semibold text-emerald-700"
+            >Altair Corp – Yevropa viza va ish joylari</span
+          >
+        </div>
+        <div class="flex items-center space-x-4">
+          <button class="text-sm">UZ/RU</button>
+          <button id="nav-open" class="md:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div
+      id="nav-overlay"
+      class="fixed inset-0 bg-white flex flex-col items-center justify-center space-y-4 text-lg font-medium hidden z-30"
+    >
+      <button id="nav-close" class="absolute top-4 right-4">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="h-6 w-6"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+      <a href="#home" class="hover:text-emerald-600">Bosh sahifa</a>
+      <a href="#apply" class="hover:text-emerald-600">Ariza qoldirish</a>
+      <a href="#jobs" class="hover:text-emerald-600">Bo‘sh ish o‘rinlari</a>
+      <a href="#services" class="hover:text-emerald-600">Xizmatlar</a>
+      <a href="#process" class="hover:text-emerald-600">Jarayon & Muddatlar</a>
+      <a href="#payments" class="hover:text-emerald-600">To‘lovlar</a>
+      <a href="#documents" class="hover:text-emerald-600">Kerakli hujjatlar</a>
+      <a href="#about" class="hover:text-emerald-600">Biz haqimizda</a>
+      <a href="#partners" class="hover:text-emerald-600">Hamkorlar</a>
+      <a href="#faq" class="hover:text-emerald-600">FAQ</a>
+      <a href="#contact" class="hover:text-emerald-600">Bog‘lanish</a>
+    </div>
+
+    <section
+      id="home"
+      class="pt-24 bg-gradient-to-r from-emerald-600 to-emerald-400 text-white text-center px-4 py-24"
+    >
+      <h1 class="text-3xl md:text-5xl font-bold mb-4">
+        Altair Corp — Yevropa viza va rasmiy ish joylari
+      </h1>
+      <p class="max-w-2xl mx-auto">
+        Biz sizga Yevropa davlatlariga viza olish va ish va o‘qish topishda
+        professional yordam beramiz. Rasmiy shartnoma, bank orqali to‘lov va
+        kafolatlar bilan.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4 justify-center">
+        <a
+          href="#apply"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >Ariza qoldirish</a
+        >
+        <a
+          href="#jobs"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >Bo`sh ish o`rinlari</a
+        >
+        <a
+          href="#services"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >Xizmatlar</a
+        >
+        <a
+          href="#process"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >Jarayon & Muddatlar</a
+        >
+        <a
+          href="#payments"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >To‘lovlar</a
+        >
+        <a
+          href="#documents"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >Kerakli hujjatlar</a
+        >
+        <a
+          href="#about"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >Biz haqimizda</a
+        >
+        <a
+          href="#partners"
+          class="bg-white text-emerald-700 px-6 py-3 rounded-2xl hover:bg-emerald-50"
+          >Hamkorlarimiz</a
+        >
+      </div>
+    </section>
+
+    <section class="py-20 bg-emerald-50">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 px-4 text-center">
+        <div class="bg-white rounded-2xl shadow p-8">
+          <div class="text-4xl font-bold text-emerald-600 mb-2">100+</div>
+          <p>Bir yil ichida vizalar</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-8">
+          <div class="text-4xl font-bold text-emerald-600 mb-2">200+</div>
+          <p>Hamkor agentliklarda rasmiy ish joylari</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-8">
+          <div class="text-4xl font-bold text-emerald-600 mb-2">24/7</div>
+          <p>Doimiy qo‘llab-quvvatlash</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">Xizmatlar</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow hover:shadow-lg">
+            Hujjat tayyorlash
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow hover:shadow-lg">
+            Tarjima xizmatlari
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow hover:shadow-lg">
+            Apostille
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow hover:shadow-lg">
+            Ariza topshirish
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow hover:shadow-lg">
+            Yo‘l-yo‘riq
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow hover:shadow-lg">
+            Bandlik agentliklari
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="py-20 bg-emerald-50">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">
+          Jarayon va muddatlar
+        </h2>
+        <p class="text-center mb-12">
+          Umumiy muddat: 3-6 oy. Barcha jarayonlar professional tarzda amalga
+          oshiriladi va har bir bosqichda mijozlar xabardor qilinadi.
+        </p>
+        <ol class="relative border-l border-emerald-300">
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >1</span
+            >
+            Maslahat
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >2</span
+            >
+            Hujjatlarni yig‘ish
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >3</span
+            >
+            Tarjima
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >4</span
+            >
+            Apostille
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >5</span
+            >
+            Ariza topshirish
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >6</span
+            >
+            Konsullikka yuborish
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >7</span
+            >
+            Ko‘rib chiqish
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >8</span
+            >
+            Javob
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >9</span
+            >
+            Vizani olish
+          </li>
+          <li class="mb-10 ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >10</span
+            >
+            To‘lovni yakunlash
+          </li>
+          <li class="ml-6">
+            <span
+              class="absolute -left-3 flex h-6 w-6 items-center justify-center rounded-full bg-emerald-600 text-white"
+              >11</span
+            >
+            Jo‘nab ketish
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="payments" class="py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">To‘lovlar</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow">
+            <h3 class="text-xl font-semibold mb-2">Birinchi to‘lov</h3>
+            <p class="text-2xl font-bold mb-4">3 200 000 so‘m</p>
+            <p>Hujjatlar, apostille, tarjima, CV, pochta</p>
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl shadow">
+            <h3 class="text-xl font-semibold mb-2">Ikkinchi to‘lov</h3>
+            <p class="text-2xl font-bold mb-4">10 000 000 so‘m</p>
+            <p>Viza chiqqandan keyin</p>
+          </div>
+        </div>
+        <p class="mt-8 text-center">Shartnoma, bank orqali, shaffof xizmat</p>
+      </div>
+    </section>
+
+    <section id="documents" class="py-20 bg-emerald-50">
+      <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">Mijozdan kerakli hujjatlar</h3>
+          <ul class="list-disc ml-5 space-y-1">
+            <li>Pasport</li>
+            <li>Sudlanmaganlik ma’lumotnomasi</li>
+            <li>3x4 foto</li>
+            <li>Diplom</li>
+            <li>Ish tajribasi</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-4">Kompaniya xizmatlari</h3>
+          <ul class="list-disc ml-5 space-y-1">
+            <li>Anketa</li>
+            <li>Apostille</li>
+            <li>CV</li>
+            <li>Tarjima</li>
+            <li>Pochta</li>
+            <li>Taklifnoma</li>
+            <li>Chipta</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-20">
+      <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-3xl font-bold mb-4">Biz haqimizda</h2>
+          <p class="mb-4">
+            Altair Corp — Yevropa viza va ish joylari bo‘yicha professional
+            xizmat ko‘rsatuvchi kompaniya.
+          </p>
+          <ul class="list-disc ml-5 space-y-1">
+            <li>Rasmiy to‘lov</li>
+            <li>Shartnoma</li>
+            <li>Professional jamoa</li>
+            <li>24/7 qo‘llab-quvvatlash</li>
+          </ul>
+          <div class="mt-6">
+            <p>MChJ, IFUT 74900</p>
+            <p>Direktor: Ism Familiya</p>
+            <p>Manzil: Toshkent shahri</p>
+            <p>Bank: "Ipak Yo‘li" ATB</p>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-6">
+          <div class="bg-emerald-50 p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-emerald-600 mb-2">30+</div>
+            <p>Viza</p>
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-emerald-600 mb-2">1.5</div>
+            <p>Yil tajriba</p>
+          </div>
+          <div class="bg-emerald-50 p-6 rounded-2xl text-center">
+            <div class="text-3xl font-bold text-emerald-600 mb-2">100%</div>
+            <p>Rasmiy to‘lov</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partners" class="py-20 bg-emerald-50">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">Hamkorlar</h2>
+        <div class="flex flex-wrap items-center justify-center gap-10">
+          <div
+            class="h-16 w-32 bg-white flex items-center justify-center rounded-2xl shadow"
+          >
+            SMA System
+          </div>
+          <div
+            class="h-16 w-32 bg-white flex items-center justify-center rounded-2xl shadow"
+          >
+            IJC
+          </div>
+          <div
+            class="h-16 w-32 bg-white flex items-center justify-center rounded-2xl shadow"
+          >
+            "Ipak Yo‘li" ATB
+          </div>
+          <div
+            class="h-16 w-32 bg-white flex items-center justify-center rounded-2xl shadow"
+          >
+            Hamkor 4
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-20">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">FAQ</h2>
+        <div class="space-y-4">
+          <details class="bg-emerald-50 rounded-2xl p-4">
+            <summary class="font-medium cursor-pointer">Viza muddati?</summary>
+            <p class="mt-2">Viza muddati davlatga qarab farq qiladi.</p>
+          </details>
+          <details class="bg-emerald-50 rounded-2xl p-4">
+            <summary class="font-medium cursor-pointer">
+              To‘lov tartibi?
+            </summary>
+            <p class="mt-2">Ikki bosqichli to‘lov tizimi mavjud.</p>
+          </details>
+          <details class="bg-emerald-50 rounded-2xl p-4">
+            <summary class="font-medium cursor-pointer">
+              Viza rad etilsa?
+            </summary>
+            <p class="mt-2">Rad etilgan holatda hujjatlar qaytariladi.</p>
+          </details>
+          <details class="bg-emerald-50 rounded-2xl p-4">
+            <summary class="font-medium cursor-pointer">
+              Qaysi davlatlar?
+            </summary>
+            <p class="mt-2">Yevropa davlatlari bo‘yicha xizmat ko‘rsatamiz.</p>
+          </details>
+          <details class="bg-emerald-50 rounded-2xl p-4">
+            <summary class="font-medium cursor-pointer">Til talabi?</summary>
+            <p class="mt-2">
+              Minimal ingliz yoki mahalliy til talab qilinishi mumkin.
+            </p>
+          </details>
+          <details class="bg-emerald-50 rounded-2xl p-4">
+            <summary class="font-medium cursor-pointer">
+              Ish sharoitlari?
+            </summary>
+            <p class="mt-2">
+              Hamkor kompaniyalarda rasmiy ish sharoitlari taqdim etiladi.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-emerald-50">
+      <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-3xl font-bold mb-4">Bog‘lanish</h2>
+          <p>Telefon: +998 90 000 00 00</p>
+          <p>Manzil: Toshkent, O‘zbekiston</p>
+          <p>Ish vaqti: Dush–Jum 9:00–18:00</p>
+        </div>
+        <form class="bg-white p-6 rounded-2xl shadow space-y-4">
+          <div>
+            <label class="block text-sm font-medium mb-1">Ism</label>
+            <input type="text" class="w-full border rounded-lg p-2" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1">Familiya</label>
+            <input type="text" class="w-full border rounded-lg p-2" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1">Telefon</label>
+            <input type="tel" class="w-full border rounded-lg p-2" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1">Savol</label>
+            <textarea class="w-full border rounded-lg p-2"></textarea>
+          </div>
+          <button
+            class="w-full bg-emerald-600 text-white py-2 rounded-2xl hover:bg-emerald-700"
+          >
+            Yuborish
+          </button>
+        </form>
+      </div>
+      <div class="text-center mt-8">
+        <a
+          href="https://t.me/username"
+          class="inline-block bg-emerald-600 text-white px-6 py-3 rounded-2xl hover:bg-emerald-700"
+          >Telegramga yozish</a
+        >
+      </div>
+    </section>
+
+    <footer class="bg-emerald-700 text-white py-10 px-4">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 text-sm">
+        <div>
+          <h3 class="font-semibold mb-3">Altair Corp</h3>
+          <p>Yevropa viza va ish joylari bo‘yicha professional xizmatlar.</p>
+          <div class="flex space-x-3 mt-4">
+            <a href="#" aria-label="Facebook"
+              ><img src="icons/facebook.svg" class="h-5 w-5" alt="Facebook"
+            /></a>
+            <a href="#" aria-label="Instagram"
+              ><img src="icons/instagram.svg" class="h-5 w-5" alt="Instagram"
+            /></a>
+            <a href="#" aria-label="Telegram"
+              ><img src="icons/telegram.svg" class="h-5 w-5" alt="Telegram"
+            /></a>
+            <a href="#" aria-label="YouTube"
+              ><img src="icons/youtube.svg" class="h-5 w-5" alt="YouTube"
+            /></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-3">Xizmatlar</h3>
+          <ul class="space-y-1">
+            <li>
+              <a href="#services" class="hover:underline">Hujjat tayyorlash</a>
+            </li>
+            <li><a href="#services" class="hover:underline">Tarjima</a></li>
+            <li><a href="#services" class="hover:underline">Apostille</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-3">Kompaniya</h3>
+          <ul class="space-y-1">
+            <li><a href="#about" class="hover:underline">Biz haqimizda</a></li>
+            <li><a href="#partners" class="hover:underline">Hamkorlar</a></li>
+            <li><a href="#contact" class="hover:underline">Bog‘lanish</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center text-xs mt-8">
+        © 2024 Altair Corp. Barcha huquqlar himoyalangan.
+      </div>
+    </footer>
+
+    <script>
+      const openBtn = document.getElementById("nav-open");
+      const closeBtn = document.getElementById("nav-close");
+      const overlay = document.getElementById("nav-overlay");
+
+      if (openBtn && overlay) {
+        openBtn.addEventListener("click", () =>
+          overlay.classList.remove("hidden"),
+        );
+      }
+      if (closeBtn && overlay) {
+        closeBtn.addEventListener("click", () =>
+          overlay.classList.add("hidden"),
+        );
+      }
+    </script>
+  </body>
+</html>
